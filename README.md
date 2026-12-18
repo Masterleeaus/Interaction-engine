@@ -19,6 +19,12 @@
   <a href="#security-principles">Security</a>
 </p>
 
+## Relationship to the final Titan Zero architecture
+
+This is a reusable interaction-engine source project, not a second Titan Zero runtime or customer app. Titan Zero #735/#736/#788 integrate compatible patterns through one typed native interaction contract across Business, Field and Customer roles, chat, structured UI, portable popup/embed/PWA and supported channels. Deterministic facts and policy first; bounded BYOK inference only when needed. Preserve actor/tenant scope, confirmation, offline pending/reconciliation and authoritative receipts; no duplicate identity, record writer or model runtime. Standalone module verification is not host acceptance.
+
+[Canonical product roadmap](https://github.com/Masterleeaus/Titan-Zero/issues/615) · [Final product architecture](https://github.com/Masterleeaus/Titan-Zero/blob/docs/final-product-architecture-20261218/docs/FINAL_PRODUCT_ARCHITECTURE.md).
+
 ## Overview
 
 A governed interaction runtime that turns chat, voice, mobile, desktop, and API requests into authorized, traceable business workflows.
